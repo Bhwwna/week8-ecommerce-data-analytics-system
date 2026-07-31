@@ -1,0 +1,101 @@
+product_id,product_name,category,price
+P001,Laptop,Electronics,1590
+P002,Laptop,Electronics,894
+P003,Laptop,Electronics,2524
+P004,Laptop,Electronics,4422
+P005,Smartphone,Electronics,2945
+P006,Smartphone,Electronics,965
+P007,Smartphone,Electronics,2124
+P008,Smartphone,Electronics,2742
+P009,Headphones,Electronics,2040
+P010,Headphones,Electronics,1831
+P011,Headphones,Electronics,1407
+P012,Headphones,Electronics,400
+P013,Smart Watch,Electronics,578
+P014,Smart Watch,Electronics,2205
+P015,Smart Watch,Electronics,4092
+P016,Smart Watch,Electronics,796
+P017,Tablet,Electronics,3930
+P018,Tablet,Electronics,3595
+P019,Tablet,Electronics,4915
+P020,Tablet,Electronics,1792
+P021,T-Shirt,Fashion,3345
+P022,T-Shirt,Fashion,4249
+P023,T-Shirt,Fashion,3473
+P024,T-Shirt,Fashion,2198
+P025,Jeans,Fashion,1408
+P026,Jeans,Fashion,245
+P027,Jeans,Fashion,1073
+P028,Jeans,Fashion,3682
+P029,Jacket,Fashion,1992
+P030,Jacket,Fashion,1640
+P031,Jacket,Fashion,4443
+P032,Jacket,Fashion,4005
+P033,Shoes,Fashion,611
+P034,Shoes,Fashion,4766
+P035,Shoes,Fashion,2241
+P036,Shoes,Fashion,1194
+P037,Kurti,Fashion,3939
+P038,Kurti,Fashion,1292
+P039,Kurti,Fashion,4006
+P040,Kurti,Fashion,4551
+P041,Chair,Home,4778
+P042,Chair,Home,2799
+P043,Chair,Home,3825
+P044,Chair,Home,4335
+P045,Table,Home,3695
+P046,Table,Home,4688
+P047,Table,Home,3852
+P048,Table,Home,1503
+P049,Sofa,Home,4088
+P050,Sofa,Home,3886
+P051,Sofa,Home,2323
+P052,Sofa,Home,2225
+P053,Lamp,Home,2471
+P054,Lamp,Home,4470
+P055,Lamp,Home,4169
+P056,Lamp,Home,2159
+P057,Curtains,Home,2449
+P058,Curtains,Home,3803
+P059,Curtains,Home,834
+P060,Curtains,Home,2540
+P061,Python Programming,Books,2120
+P062,Python Programming,Books,2425
+P063,Python Programming,Books,2951
+P064,Python Programming,Books,2819
+P065,Data Science,Books,4624
+P066,Data Science,Books,860
+P067,Data Science,Books,1333
+P068,Data Science,Books,1435
+P069,AI Basics,Books,2094
+P070,AI Basics,Books,3337
+P071,AI Basics,Books,1451
+P072,AI Basics,Books,1952
+P073,Machine Learning,Books,726
+P074,Machine Learning,Books,3598
+P075,Machine Learning,Books,3539
+P076,Machine Learning,Books,2910
+P077,SQL Guide,Books,4645
+P078,SQL Guide,Books,4016
+P079,SQL Guide,Books,3606
+P080,SQL Guide,Books,710
+P081,Football,Sports,1894
+P082,Football,Sports,3641
+P083,Football,Sports,3390
+P084,Football,Sports,4984
+P085,Cricket Bat,Sports,360
+P086,Cricket Bat,Sports,4916
+P087,Cricket Bat,Sports,3316
+P088,Cricket Bat,Sports,4107
+P089,Badminton Racket,Sports,248
+P090,Badminton Racket,Sports,3081
+P091,Badminton Racket,Sports,2646
+P092,Badminton Racket,Sports,3394
+P093,Yoga Mat,Sports,3632
+P094,Yoga Mat,Sports,4609
+P095,Yoga Mat,Sports,4673
+P096,Yoga Mat,Sports,2006
+P097,Dumbbells,Sports,4199
+P098,Dumbbells,Sports,1997
+P099,Dumbbells,Sports,2435
+P100,Dumbbells,Sports,3770
